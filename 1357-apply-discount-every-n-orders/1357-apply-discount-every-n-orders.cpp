@@ -23,6 +23,7 @@ public:
         if (i == 0) {
             return x - (discount * x) / 100.0;
         }
+        
         return x;
     }
 };
