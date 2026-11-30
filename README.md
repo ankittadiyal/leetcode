@@ -15,6 +15,7 @@ leetcode solutions auto commited...
 | [0349-intersection-of-two-arrays](https://github.com/ankittadiyal/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/ankittadiyal/leetcode/tree/master/0389-find-the-difference) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ankittadiyal/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/ankittadiyal/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2747-count-zero-request-servers](https://github.com/ankittadiyal/leetcode/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ankittadiyal/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ankittadiyal/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -126,6 +127,7 @@ leetcode solutions auto commited...
 | [0977-squares-of-a-sorted-array](https://github.com/ankittadiyal/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1254-number-of-closed-islands](https://github.com/ankittadiyal/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ankittadiyal/leetcode/tree/master/1267-count-servers-that-communicate) |
+| [1357-apply-discount-every-n-orders](https://github.com/ankittadiyal/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ankittadiyal/leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ankittadiyal/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ankittadiyal/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -417,4 +419,8 @@ leetcode solutions auto commited...
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ankittadiyal/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/ankittadiyal/leetcode/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
